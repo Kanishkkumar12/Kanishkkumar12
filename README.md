@@ -1,5 +1,7 @@
 # Hi, I'm Kanishk 👋
 
+Embedded Systems | IoT Developer | MQTT | Firmware
+
 🎓 B.Tech – Electronics and Communication  
 🔧 Embedded Systems | IoT | Firmware Development  
 
