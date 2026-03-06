@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Kanishk 👋
 
-<!--
-**Kanishkkumar12/Kanishkkumar12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech – Electronics and Communication  
+🔧 Embedded Systems | IoT | Firmware Development  
 
-Here are some ideas to get you started:
+## 🔭 Current Work
+- IoT Automation
+- MQTT based irrigation system
+- Embedded firmware development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- C / C++
+- Embedded Systems
+- IoT
+- MQTT Communication
+- RTOS concepts
+
+## 📂 Featured Projects
+- RFID Driver (C firmware)
+- Krishimitra – Smart Irrigation Automation
+- Face Recognition System (Python)
+
+## 📫 Connect
+- LinkedIn: ([Kanishk Kumar](https://www.linkedin.com/in/kanishkkumar1212/))
